@@ -66,8 +66,10 @@ location ~ \.php$ {
 sudo yum install php-fpm
 
 
-Next, restart php-fpm as shown below:
+**Next, restart php-fpm as shown below:**
 
 sudo systemctl restart php-fpm
+
+
 Next, access phpMyAdmin from the browser on your domain name or server's IP address.
 
